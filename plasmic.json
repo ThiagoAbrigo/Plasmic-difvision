@@ -1,0 +1,189 @@
+{
+  "platform": "nextjs",
+  "code": {
+    "lang": "ts",
+    "scheme": "blackbox",
+    "reactRuntime": "classic"
+  },
+  "style": {
+    "scheme": "css-modules",
+    "defaultStyleCssFilePath": "plasmic/plasmic__default_style.css"
+  },
+  "images": {
+    "scheme": "public-files",
+    "publicDir": "../public",
+    "publicUrlPrefix": "/"
+  },
+  "tokens": {
+    "scheme": "theo",
+    "tokensFilePath": "plasmic-tokens.theo.json"
+  },
+  "srcDir": "components",
+  "defaultPlasmicDir": "./plasmic",
+  "projects": [
+    {
+      "projectId": "eYG7fcMNMgaLLXNKjgAE4K",
+      "projectApiToken": "zE1jX4bA49n8skvZ1SfvSF8GvEY61ZCAz8DkRdwY0fL0w8LDmnpNVuE9mpWXD8PCVdWbCd87cuS3WRvbZ0xg",
+      "projectName": "Website starter",
+      "version": "latest",
+      "cssFilePath": "plasmic/website_starter/plasmic.module.css",
+      "components": [
+        {
+          "id": "AMCrOcR--hWb",
+          "name": "Homepage",
+          "type": "managed",
+          "projectId": "eYG7fcMNMgaLLXNKjgAE4K",
+          "renderModuleFilePath": "plasmic/website_starter/PlasmicHomepage.tsx",
+          "importSpec": {
+            "modulePath": "../pages/index.tsx"
+          },
+          "cssFilePath": "plasmic/website_starter/PlasmicHomepage.module.css",
+          "scheme": "blackbox",
+          "componentType": "page",
+          "path": "/"
+        },
+        {
+          "id": "bUH3U8f5f4Xa",
+          "name": "Navbar",
+          "type": "managed",
+          "projectId": "eYG7fcMNMgaLLXNKjgAE4K",
+          "renderModuleFilePath": "plasmic/website_starter/PlasmicNavbar.tsx",
+          "importSpec": {
+            "modulePath": "Navbar.tsx"
+          },
+          "cssFilePath": "plasmic/website_starter/PlasmicNavbar.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        },
+        {
+          "id": "bNO_yFtNPhOC",
+          "name": "Footer",
+          "type": "managed",
+          "projectId": "eYG7fcMNMgaLLXNKjgAE4K",
+          "renderModuleFilePath": "plasmic/website_starter/PlasmicFooter.tsx",
+          "importSpec": {
+            "modulePath": "Footer.tsx"
+          },
+          "cssFilePath": "plasmic/website_starter/PlasmicFooter.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        }
+      ],
+      "icons": [
+        {
+          "id": "kbX64pWSOZM8",
+          "name": "Group2Icon",
+          "moduleFilePath": "plasmic/website_starter/icons/PlasmicIcon__Group2.tsx"
+        },
+        {
+          "id": "K9XRe7UwPniZ",
+          "name": "DividerIcon",
+          "moduleFilePath": "plasmic/website_starter/icons/PlasmicIcon__Divider.tsx"
+        },
+        {
+          "id": "r0SJvKAxx0Py",
+          "name": "FrameIcon",
+          "moduleFilePath": "plasmic/website_starter/icons/PlasmicIcon__Frame.tsx"
+        },
+        {
+          "id": "wBBSpTg_JtRt",
+          "name": "Frame2Icon",
+          "moduleFilePath": "plasmic/website_starter/icons/PlasmicIcon__Frame2.tsx"
+        },
+        {
+          "id": "R0g8NkpgPVYP",
+          "name": "Frame3Icon",
+          "moduleFilePath": "plasmic/website_starter/icons/PlasmicIcon__Frame3.tsx"
+        },
+        {
+          "id": "UOkmw_2-l_Jp",
+          "name": "FacebookIcon",
+          "moduleFilePath": "plasmic/website_starter/icons/PlasmicIcon__Facebook.tsx"
+        },
+        {
+          "id": "XT_zTH7tIDLp",
+          "name": "XIcon",
+          "moduleFilePath": "plasmic/website_starter/icons/PlasmicIcon__X.tsx"
+        },
+        {
+          "id": "31w0WreX3GOZ",
+          "name": "YoutubeIcon",
+          "moduleFilePath": "plasmic/website_starter/icons/PlasmicIcon__Youtube.tsx"
+        },
+        {
+          "id": "q0TXNFpBsiLm",
+          "name": "Vector4Icon",
+          "moduleFilePath": "plasmic/website_starter/icons/PlasmicIcon__Vector4.tsx"
+        },
+        {
+          "id": "B8FxrxFiU0vC",
+          "name": "Vector3Icon",
+          "moduleFilePath": "plasmic/website_starter/icons/PlasmicIcon__Vector3.tsx"
+        }
+      ],
+      "images": [
+        {
+          "id": "mV7sR2ZlZ-xd",
+          "name": "homepage_img_05 1",
+          "filePath": "../public/plasmic/website_starter/images/homepageImg051.jpg"
+        },
+        {
+          "id": "2vGotYbGP4hE",
+          "name": "uuid-d45b873c-3cc6-4ed8-9038-f088beeb9443",
+          "filePath": "../public/plasmic/website_starter/images/uuidD45B873C3Cc64Ed89038F088Beeb9443.svg"
+        },
+        {
+          "id": "6zPRSEbB6tPw",
+          "name": "Frame 15",
+          "filePath": "../public/plasmic/website_starter/images/frame15.svg"
+        },
+        {
+          "id": "cuznTV2Dj4Zj",
+          "name": "Instagram",
+          "filePath": "../public/plasmic/website_starter/images/instagram.svg"
+        },
+        {
+          "id": "HIHvzMM-xFJe",
+          "name": "LinkedIn",
+          "filePath": "../public/plasmic/website_starter/images/linkedIn.svg"
+        }
+      ],
+      "indirect": false,
+      "globalContextsFilePath": "",
+      "splitsProviderFilePath": "",
+      "styleTokensProviderFilePath": "plasmic/website_starter/PlasmicStyleTokensProvider.tsx",
+      "projectModuleFilePath": "plasmic/website_starter/plasmic.tsx",
+      "codeComponents": [
+        {
+          "id": "CIP1cMaWahtU",
+          "name": "PlasmicHead",
+          "displayName": "hostless-plasmic-head",
+          "componentImportPath": "@plasmicapp/react-web"
+        },
+        {
+          "id": "KIKPqQ9Fwtg7",
+          "name": "Fetcher",
+          "displayName": "plasmic-data-source-fetcher",
+          "componentImportPath": "@plasmicapp/react-web/lib/data-sources"
+        }
+      ],
+      "customFunctions": []
+    }
+  ],
+  "globalVariants": {
+    "variantGroups": [
+      {
+        "id": "u4f0I_RaukDh",
+        "name": "Screen",
+        "projectId": "eYG7fcMNMgaLLXNKjgAE4K",
+        "contextFilePath": "plasmic/website_starter/PlasmicGlobalVariant__Screen.tsx"
+      }
+    ]
+  },
+  "wrapPagesWithGlobalContexts": true,
+  "nextjsConfig": {
+    "pagesDir": "../pages"
+  },
+  "cliVersion": "0.1.342",
+  "$schema": "https://unpkg.com/@plasmicapp/cli@0.1.342/dist/plasmic.schema.json"
+}

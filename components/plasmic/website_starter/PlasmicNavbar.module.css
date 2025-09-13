@@ -1,0 +1,193 @@
+.navbar {
+  background: rgba(22, 21, 47, 1);
+  width: 1440px;
+  height: 72px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding-left: 64px;
+  padding-right: 64px;
+  position: relative;
+}
+.container {
+  height: auto;
+  display: flex;
+  position: relative;
+  align-self: stretch;
+  flex-direction: row;
+  column-gap: 32px;
+  align-items: center;
+  justify-content: space-between;
+}
+@media (min-width: 0px) and (max-width: 768px) {
+  .container {
+    display: none;
+  }
+}
+.img {
+  object-fit: cover;
+  max-width: 100%;
+  width: 139px;
+  height: 33.34187698364258px;
+  display: block;
+  position: relative;
+  flex-shrink: 0;
+}
+.img > picture > img {
+  object-fit: cover;
+}
+.column {
+  width: auto;
+  height: auto;
+  display: flex;
+  position: relative;
+  flex-direction: row;
+  column-gap: 32px;
+  align-items: center;
+  justify-content: center;
+}
+.navLinks {
+  width: auto;
+  height: auto;
+  display: flex;
+  position: relative;
+  flex-direction: row;
+  column-gap: 32px;
+  align-items: center;
+  justify-content: flex-end;
+}
+.button {
+  width: auto;
+  height: auto;
+  display: flex;
+  position: relative;
+  flex-direction: row;
+  column-gap: 8px;
+  align-items: center;
+  justify-content: center;
+}
+.button2 {
+  display: block;
+  font-size: 16px;
+  font-family: "ITC Avant Garde Gothic Pro";
+  letter-spacing: 0em;
+  line-height: 1.5;
+  color: rgba(251, 244, 249, 1);
+  position: relative;
+}
+.button3 {
+  width: auto;
+  height: auto;
+  display: flex;
+  position: relative;
+  flex-direction: row;
+  column-gap: 8px;
+  align-items: center;
+  justify-content: center;
+}
+.button4 {
+  display: block;
+  font-size: 16px;
+  font-family: "ITC Avant Garde Gothic Pro";
+  letter-spacing: 0em;
+  line-height: 1.5;
+  color: rgba(251, 244, 249, 1);
+  position: relative;
+}
+.button5 {
+  width: auto;
+  height: auto;
+  display: flex;
+  position: relative;
+  flex-direction: row;
+  column-gap: 8px;
+  align-items: center;
+  justify-content: center;
+}
+.button6 {
+  display: block;
+  font-size: 16px;
+  font-family: "ITC Avant Garde Gothic Pro";
+  letter-spacing: 0em;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 1);
+  position: relative;
+}
+.button7 {
+  width: auto;
+  height: auto;
+  display: flex;
+  position: relative;
+  flex-direction: row;
+  column-gap: 8px;
+  align-items: center;
+  justify-content: center;
+}
+.button8 {
+  display: block;
+  font-size: 16px;
+  font-family: "ITC Avant Garde Gothic Pro";
+  letter-spacing: 0em;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 1);
+  position: relative;
+}
+.button9 {
+  width: auto;
+  height: auto;
+  display: flex;
+  position: relative;
+  flex-direction: row;
+  column-gap: 8px;
+  align-items: center;
+  justify-content: center;
+}
+.button10 {
+  display: block;
+  font-size: 16px;
+  font-family: "ITC Avant Garde Gothic Pro";
+  letter-spacing: 0em;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 1);
+  position: relative;
+}
+.actions {
+  background: linear-gradient(
+      -107.41deg,
+      rgba(106, 76, 153, 1) 9.11%,
+      rgba(234, 77, 94, 1) 108.92%
+    )
+    0% 0% / 100% 100% no-repeat;
+  width: auto;
+  height: auto;
+  display: flex;
+  position: relative;
+  flex-direction: row;
+  column-gap: 16px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+}
+.button11 {
+  width: auto;
+  height: auto;
+  display: flex;
+  position: relative;
+  flex-direction: row;
+  column-gap: 8px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  padding: 8px 20px;
+}
+.button12 {
+  display: block;
+  font-size: 16px;
+  font-family: "ITC Avant Garde Gothic Pro";
+  font-weight: 500;
+  letter-spacing: 0em;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 1);
+  position: relative;
+}

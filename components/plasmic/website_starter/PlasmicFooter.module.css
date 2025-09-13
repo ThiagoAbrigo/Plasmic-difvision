@@ -1,0 +1,1201 @@
+.footer {
+  background: rgba(22, 21, 47, 1);
+  width: 1440px;
+  height: auto;
+  display: flex;
+  overflow: hidden;
+  flex-direction: column;
+  row-gap: 80px;
+  align-items: center;
+  justify-content: flex-start;
+  position: relative;
+  padding: 80px;
+}
+.container4 {
+  height: auto;
+  display: flex;
+  position: relative;
+  flex-direction: column;
+  row-gap: 32px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+}
+.frame68 {
+  width: auto;
+  height: auto;
+  display: flex;
+  position: relative;
+  flex-direction: column;
+  row-gap: 16px;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+.uuidD45B873C3Cc64Ed89038F088Beeb9443 {
+  width: 262px;
+  height: auto;
+  display: flex;
+  position: relative;
+  flex-direction: row;
+  column-gap: 5px;
+  align-items: center;
+  justify-content: flex-start;
+}
+.svg__cwvXk {
+  object-fit: cover;
+  max-width: 100%;
+  color: #fff;
+  width: 31.417627334594727px;
+  height: 33.34210205078125px;
+  display: block;
+  position: relative;
+  flex-shrink: 0;
+}
+.img__xSed7 {
+  object-fit: cover;
+  max-width: 100%;
+  width: 102.81101989746094px;
+  height: 10.962955474853516px;
+  display: flex;
+  position: relative;
+  flex-direction: row;
+  column-gap: 2px;
+  align-items: center;
+  justify-content: flex-start;
+  flex-shrink: 0;
+}
+.img__xSed7 > picture > img {
+  object-fit: cover;
+}
+.frame67 {
+  width: auto;
+  height: auto;
+  display: flex;
+  position: relative;
+  flex-direction: column;
+  row-gap: 16px;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+.text__w0NmS {
+  display: block;
+  font-size: 14px;
+  font-family: "ITC Avant Garde Gothic Pro";
+  letter-spacing: 0em;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 1);
+  position: relative;
+}
+.svg__iMujA {
+  object-fit: cover;
+  max-width: 100%;
+  color: #f3d6e9;
+  width: 1280px;
+  height: 1px;
+  display: block;
+  position: relative;
+  align-self: stretch;
+  flex-shrink: 0;
+}
+.content2 {
+  height: auto;
+  display: flex;
+  position: relative;
+  align-self: stretch;
+  flex-direction: row;
+  column-gap: 128px;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+.frame17 {
+  width: auto;
+  height: auto;
+  display: flex;
+  position: relative;
+  flex-direction: column;
+  row-gap: 24px;
+  align-items: flex-start;
+  justify-content: center;
+}
+.column2 {
+  width: 261px;
+  height: 24px;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+  flex-direction: column;
+  row-gap: 16px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+}
+.text___3OuZr {
+  display: block;
+  font-size: 16px;
+  font-family: "ITC Avant Garde Gothic Pro";
+  font-weight: 700;
+  letter-spacing: 0em;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 1);
+  position: relative;
+  width: 261px;
+}
+.footerLinks {
+  height: auto;
+  display: flex;
+  position: relative;
+  align-self: stretch;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+.link {
+  height: auto;
+  display: flex;
+  position: relative;
+  align-self: stretch;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+.button17 {
+  width: auto;
+  height: auto;
+  display: flex;
+  position: relative;
+  flex-direction: row;
+  column-gap: 8px;
+  align-items: center;
+  justify-content: center;
+}
+.button18 {
+  display: block;
+  font-size: 14px;
+  font-family: "ITC Avant Garde Gothic Pro";
+  letter-spacing: 0em;
+  line-height: 1.5;
+  color: rgba(251, 244, 249, 1);
+  position: relative;
+}
+.link2 {
+  height: auto;
+  display: flex;
+  position: relative;
+  align-self: stretch;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+.button19 {
+  width: auto;
+  height: auto;
+  display: flex;
+  position: relative;
+  flex-direction: row;
+  column-gap: 8px;
+  align-items: center;
+  justify-content: center;
+}
+.button20 {
+  display: block;
+  font-size: 14px;
+  font-family: "ITC Avant Garde Gothic Pro";
+  letter-spacing: 0em;
+  line-height: 1.5;
+  color: rgba(251, 244, 249, 1);
+  position: relative;
+}
+.link3 {
+  height: auto;
+  display: flex;
+  position: relative;
+  align-self: stretch;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+.button21 {
+  width: auto;
+  height: auto;
+  display: flex;
+  position: relative;
+  flex-direction: row;
+  column-gap: 8px;
+  align-items: center;
+  justify-content: center;
+}
+.button22 {
+  display: block;
+  font-size: 14px;
+  font-family: "ITC Avant Garde Gothic Pro";
+  letter-spacing: 0em;
+  line-height: 1.5;
+  color: rgba(251, 244, 249, 1);
+  position: relative;
+}
+.link4 {
+  height: auto;
+  display: flex;
+  position: relative;
+  align-self: stretch;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+.button23 {
+  width: auto;
+  height: auto;
+  display: flex;
+  position: relative;
+  flex-direction: row;
+  column-gap: 8px;
+  align-items: center;
+  justify-content: center;
+}
+.button24 {
+  display: block;
+  font-size: 14px;
+  font-family: "ITC Avant Garde Gothic Pro";
+  letter-spacing: 0em;
+  line-height: 1.5;
+  color: rgba(251, 244, 249, 1);
+  position: relative;
+}
+.frame18 {
+  width: auto;
+  height: auto;
+  display: flex;
+  position: relative;
+  flex-direction: column;
+  row-gap: 24px;
+  align-items: flex-start;
+  justify-content: center;
+}
+.column3 {
+  width: 261px;
+  height: 24px;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+  flex-direction: column;
+  row-gap: 16px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+}
+.text__qcu25 {
+  display: block;
+  font-size: 16px;
+  font-family: "ITC Avant Garde Gothic Pro";
+  font-weight: 700;
+  letter-spacing: 0em;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 1);
+  position: relative;
+  width: 261px;
+}
+.footerLinks2 {
+  height: auto;
+  display: flex;
+  position: relative;
+  align-self: stretch;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+.link5 {
+  height: auto;
+  display: flex;
+  position: relative;
+  align-self: stretch;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+.button25 {
+  width: auto;
+  height: auto;
+  display: flex;
+  position: relative;
+  flex-direction: row;
+  column-gap: 8px;
+  align-items: center;
+  justify-content: center;
+}
+.button26 {
+  display: block;
+  font-size: 14px;
+  font-family: "ITC Avant Garde Gothic Pro";
+  letter-spacing: 0em;
+  line-height: 1.5;
+  color: rgba(251, 244, 249, 1);
+  position: relative;
+}
+.link6 {
+  height: auto;
+  display: flex;
+  position: relative;
+  align-self: stretch;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+.button27 {
+  width: auto;
+  height: auto;
+  display: flex;
+  position: relative;
+  flex-direction: row;
+  column-gap: 8px;
+  align-items: center;
+  justify-content: center;
+}
+.button28 {
+  display: block;
+  font-size: 14px;
+  font-family: "ITC Avant Garde Gothic Pro";
+  letter-spacing: 0em;
+  line-height: 1.5;
+  color: rgba(251, 244, 249, 1);
+  position: relative;
+}
+.link7 {
+  height: auto;
+  display: flex;
+  position: relative;
+  align-self: stretch;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+.button29 {
+  width: auto;
+  height: auto;
+  display: flex;
+  position: relative;
+  flex-direction: row;
+  column-gap: 8px;
+  align-items: center;
+  justify-content: center;
+}
+.button30 {
+  display: block;
+  font-size: 14px;
+  font-family: "ITC Avant Garde Gothic Pro";
+  letter-spacing: 0em;
+  line-height: 1.5;
+  color: rgba(251, 244, 249, 1);
+  position: relative;
+}
+.link8 {
+  height: auto;
+  display: flex;
+  position: relative;
+  align-self: stretch;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+.button31 {
+  width: auto;
+  height: auto;
+  display: flex;
+  position: relative;
+  flex-direction: row;
+  column-gap: 8px;
+  align-items: center;
+  justify-content: center;
+}
+.button32 {
+  display: block;
+  font-size: 14px;
+  font-family: "ITC Avant Garde Gothic Pro";
+  letter-spacing: 0em;
+  line-height: 1.5;
+  color: rgba(251, 244, 249, 1);
+  position: relative;
+}
+.link9 {
+  height: auto;
+  display: flex;
+  position: relative;
+  align-self: stretch;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+.button33 {
+  width: auto;
+  height: auto;
+  display: flex;
+  position: relative;
+  flex-direction: row;
+  column-gap: 8px;
+  align-items: center;
+  justify-content: center;
+}
+.button34 {
+  display: block;
+  font-size: 14px;
+  font-family: "ITC Avant Garde Gothic Pro";
+  letter-spacing: 0em;
+  line-height: 1.5;
+  color: rgba(251, 244, 249, 1);
+  position: relative;
+}
+.link10 {
+  height: auto;
+  display: flex;
+  position: relative;
+  align-self: stretch;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+.button35 {
+  width: auto;
+  height: auto;
+  display: flex;
+  position: relative;
+  flex-direction: row;
+  column-gap: 8px;
+  align-items: center;
+  justify-content: center;
+}
+.button36 {
+  display: block;
+  font-size: 14px;
+  font-family: "ITC Avant Garde Gothic Pro";
+  letter-spacing: 0em;
+  line-height: 1.5;
+  color: rgba(251, 244, 249, 1);
+  position: relative;
+}
+.frame16 {
+  width: auto;
+  height: auto;
+  display: flex;
+  position: relative;
+  flex-direction: row;
+  column-gap: 40px;
+  align-items: center;
+  justify-content: flex-start;
+}
+.column4 {
+  width: 261px;
+  height: auto;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+  flex-direction: column;
+  row-gap: 16px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+}
+.text___908Zc {
+  display: block;
+  font-size: 16px;
+  font-family: "ITC Avant Garde Gothic Pro";
+  font-weight: 700;
+  letter-spacing: 0em;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 1);
+  align-self: stretch;
+  position: relative;
+}
+.footerLinks3 {
+  height: auto;
+  display: flex;
+  position: relative;
+  align-self: stretch;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+.link11 {
+  height: auto;
+  display: flex;
+  position: relative;
+  align-self: stretch;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+.button37 {
+  width: auto;
+  height: auto;
+  display: flex;
+  position: relative;
+  flex-direction: row;
+  column-gap: 8px;
+  align-items: center;
+  justify-content: center;
+}
+.button38 {
+  display: block;
+  font-size: 14px;
+  font-family: "ITC Avant Garde Gothic Pro";
+  letter-spacing: 0em;
+  line-height: 1.5;
+  color: rgba(251, 244, 249, 1);
+  position: relative;
+}
+.link12 {
+  height: auto;
+  display: flex;
+  position: relative;
+  align-self: stretch;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+.button39 {
+  width: auto;
+  height: auto;
+  display: flex;
+  position: relative;
+  flex-direction: row;
+  column-gap: 8px;
+  align-items: center;
+  justify-content: center;
+}
+.button40 {
+  display: block;
+  font-size: 14px;
+  font-family: "ITC Avant Garde Gothic Pro";
+  letter-spacing: 0em;
+  line-height: 1.5;
+  color: rgba(251, 244, 249, 1);
+  position: relative;
+}
+.link13 {
+  height: auto;
+  display: flex;
+  position: relative;
+  align-self: stretch;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+.button41 {
+  width: auto;
+  height: auto;
+  display: flex;
+  position: relative;
+  flex-direction: row;
+  column-gap: 8px;
+  align-items: center;
+  justify-content: center;
+}
+.button42 {
+  display: block;
+  font-size: 14px;
+  font-family: "ITC Avant Garde Gothic Pro";
+  letter-spacing: 0em;
+  line-height: 1.5;
+  color: rgba(251, 244, 249, 1);
+  position: relative;
+}
+.link14 {
+  height: auto;
+  display: flex;
+  position: relative;
+  align-self: stretch;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+.button43 {
+  width: auto;
+  height: auto;
+  display: flex;
+  position: relative;
+  flex-direction: row;
+  column-gap: 8px;
+  align-items: center;
+  justify-content: center;
+}
+.button44 {
+  display: block;
+  font-size: 14px;
+  font-family: "ITC Avant Garde Gothic Pro";
+  letter-spacing: 0em;
+  line-height: 1.5;
+  color: rgba(251, 244, 249, 1);
+  position: relative;
+}
+.link15 {
+  height: auto;
+  display: flex;
+  position: relative;
+  align-self: stretch;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+.button45 {
+  width: auto;
+  height: auto;
+  display: flex;
+  position: relative;
+  flex-direction: row;
+  column-gap: 8px;
+  align-items: center;
+  justify-content: center;
+}
+.button46 {
+  display: block;
+  font-size: 14px;
+  font-family: "ITC Avant Garde Gothic Pro";
+  letter-spacing: 0em;
+  line-height: 1.5;
+  color: rgba(251, 244, 249, 1);
+  position: relative;
+}
+.link16 {
+  height: auto;
+  display: flex;
+  position: relative;
+  align-self: stretch;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+.button47 {
+  width: auto;
+  height: auto;
+  display: flex;
+  position: relative;
+  flex-direction: row;
+  column-gap: 8px;
+  align-items: center;
+  justify-content: center;
+}
+.button48 {
+  display: block;
+  font-size: 14px;
+  font-family: "ITC Avant Garde Gothic Pro";
+  letter-spacing: 0em;
+  line-height: 1.5;
+  color: rgba(251, 244, 249, 1);
+  position: relative;
+}
+.newslatter {
+  width: 261px;
+  height: auto;
+  display: flex;
+  position: relative;
+  flex-direction: column;
+  row-gap: 24px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+}
+.text___4Plzc {
+  display: block;
+  font-size: 16px;
+  font-family: "ITC Avant Garde Gothic Pro";
+  font-weight: 700;
+  letter-spacing: 0em;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 1);
+  align-self: stretch;
+  position: relative;
+}
+.frame13 {
+  height: auto;
+  display: flex;
+  position: relative;
+  align-self: stretch;
+  flex-direction: column;
+  row-gap: 16px;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+.frame33683 {
+  height: auto;
+  display: flex;
+  position: relative;
+  align-self: stretch;
+  flex-direction: row;
+  column-gap: 8px;
+  align-items: center;
+  justify-content: flex-start;
+}
+.svg__iHXhp {
+  object-fit: cover;
+  max-width: 100%;
+  color: #f3d6e9;
+  width: 24px;
+  height: 24px;
+  display: block;
+  position: relative;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+.button49 {
+  width: auto;
+  height: auto;
+  display: flex;
+  position: relative;
+  flex-direction: row;
+  column-gap: 8px;
+  align-items: center;
+  justify-content: center;
+}
+.button50 {
+  display: block;
+  font-size: 14px;
+  font-family: "ITC Avant Garde Gothic Pro";
+  letter-spacing: 0em;
+  line-height: 1.5;
+  color: rgba(251, 244, 249, 1);
+  position: relative;
+}
+.frame33684 {
+  height: auto;
+  display: flex;
+  position: relative;
+  align-self: stretch;
+  flex-direction: row;
+  column-gap: 8px;
+  align-items: center;
+  justify-content: flex-start;
+}
+.svg__lxFB {
+  object-fit: cover;
+  max-width: 100%;
+  color: #f3d6e9;
+  width: 24px;
+  height: 24px;
+  display: block;
+  position: relative;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+.button51 {
+  width: auto;
+  height: auto;
+  display: flex;
+  position: relative;
+  flex-direction: row;
+  column-gap: 8px;
+  align-items: center;
+  justify-content: center;
+}
+.button52 {
+  display: block;
+  font-size: 14px;
+  font-family: "ITC Avant Garde Gothic Pro";
+  letter-spacing: 0em;
+  line-height: 1.5;
+  color: rgba(251, 244, 249, 1);
+  position: relative;
+}
+.frame33685 {
+  height: auto;
+  display: flex;
+  position: relative;
+  align-self: stretch;
+  flex-direction: row;
+  column-gap: 8px;
+  align-items: center;
+  justify-content: flex-start;
+}
+.svg__wRnAk {
+  object-fit: cover;
+  max-width: 100%;
+  color: #f3d6e9;
+  width: 24px;
+  height: 24px;
+  display: block;
+  position: relative;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+.button53 {
+  width: auto;
+  height: auto;
+  display: flex;
+  position: relative;
+  flex-direction: row;
+  column-gap: 8px;
+  align-items: center;
+  justify-content: center;
+}
+.button54 {
+  display: block;
+  font-size: 14px;
+  font-family: "ITC Avant Garde Gothic Pro";
+  letter-spacing: 0em;
+  line-height: 1.5;
+  color: rgba(251, 244, 249, 1);
+  position: relative;
+}
+.actions5 {
+  height: auto;
+  display: flex;
+  position: relative;
+  align-self: stretch;
+  flex-direction: column;
+  row-gap: 12px;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+.form {
+  height: 40px;
+  display: flex;
+  position: relative;
+  align-self: stretch;
+  flex-direction: row;
+  column-gap: 16px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+}
+.actions6 {
+  background: linear-gradient(
+      -106.54deg,
+      rgba(106, 76, 153, 1) 8.25%,
+      rgba(234, 77, 94, 1) 108.08%
+    )
+    0% 0% / 100% 100% no-repeat;
+  width: auto;
+  height: auto;
+  display: flex;
+  position: relative;
+  flex-direction: row;
+  column-gap: 16px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+}
+.button55 {
+  width: auto;
+  height: auto;
+  display: flex;
+  position: relative;
+  flex-direction: row;
+  column-gap: 8px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  padding: 8px 20px;
+}
+.button56 {
+  display: block;
+  font-size: 16px;
+  font-family: "ITC Avant Garde Gothic Pro";
+  font-weight: 500;
+  letter-spacing: 0em;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 1);
+  position: relative;
+}
+.socialLinks {
+  width: auto;
+  height: auto;
+  display: flex;
+  position: relative;
+  flex-direction: row;
+  column-gap: 12px;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+.svg__jnbGh {
+  object-fit: cover;
+  max-width: 100%;
+  color: #fff;
+  width: 24px;
+  height: 24px;
+  display: block;
+  position: relative;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+.img__vDzfx {
+  object-fit: cover;
+  max-width: 100%;
+  width: 24px;
+  height: 24px;
+  display: block;
+  position: relative;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+.img__vDzfx > picture > img {
+  object-fit: cover;
+}
+.svg__r0FoB {
+  object-fit: cover;
+  max-width: 100%;
+  color: #fff;
+  width: 24px;
+  height: 24px;
+  display: block;
+  position: relative;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+.img__flhgv {
+  object-fit: cover;
+  max-width: 100%;
+  width: 24px;
+  height: 24px;
+  display: block;
+  position: relative;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+.img__flhgv > picture > img {
+  object-fit: cover;
+}
+.svg___9DyF4 {
+  object-fit: cover;
+  max-width: 100%;
+  color: #fff;
+  width: 24px;
+  height: 24px;
+  display: block;
+  position: relative;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+.credits {
+  height: auto;
+  display: flex;
+  position: relative;
+  align-self: stretch;
+  flex-direction: column;
+  row-gap: 32px;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+.svg__f2TvM {
+  object-fit: cover;
+  max-width: 100%;
+  color: #f3d6e9;
+  width: 1280px;
+  height: 1px;
+  display: block;
+  position: relative;
+  align-self: stretch;
+  flex-shrink: 0;
+}
+.frame66 {
+  height: auto;
+  display: flex;
+  position: relative;
+  align-self: stretch;
+  flex-direction: row;
+  column-gap: 32px;
+  align-items: center;
+  justify-content: space-between;
+}
+.row {
+  width: auto;
+  height: auto;
+  display: flex;
+  position: relative;
+  flex-direction: row;
+  column-gap: 64px;
+  align-items: center;
+  justify-content: flex-start;
+}
+.frame33698 {
+  width: auto;
+  height: auto;
+  display: flex;
+  position: relative;
+  flex-direction: row;
+  column-gap: 8px;
+  align-items: center;
+  justify-content: flex-start;
+}
+.button57 {
+  width: auto;
+  height: auto;
+  display: flex;
+  position: relative;
+  flex-direction: row;
+  column-gap: 8px;
+  align-items: center;
+  justify-content: center;
+}
+.button58 {
+  display: block;
+  font-size: 14px;
+  font-family: "ITC Avant Garde Gothic Pro";
+  letter-spacing: 0em;
+  line-height: 1.5;
+  color: rgba(251, 244, 249, 1);
+  position: relative;
+}
+.svg__wODiY {
+  object-fit: cover;
+  max-width: 100%;
+  color: #f3d6e9;
+  width: 2px;
+  height: 16px;
+  display: block;
+  position: relative;
+  flex-shrink: 0;
+}
+.text__xdeHm {
+  display: block;
+  font-size: 14px;
+  font-family: "ITC Avant Garde Gothic Pro";
+  letter-spacing: 0em;
+  line-height: 1.5;
+  color: rgba(251, 244, 249, 1);
+  position: relative;
+}
+.svg__lcf5M {
+  object-fit: cover;
+  max-width: 100%;
+  color: #f3d6e9;
+  width: 2px;
+  height: 35px;
+  display: block;
+  position: relative;
+  flex-shrink: 0;
+}
+.button59 {
+  width: auto;
+  height: auto;
+  display: flex;
+  position: relative;
+  flex-direction: row;
+  column-gap: 8px;
+  align-items: center;
+  justify-content: center;
+}
+.button60 {
+  display: block;
+  font-size: 14px;
+  font-family: "ITC Avant Garde Gothic Pro";
+  letter-spacing: 0em;
+  line-height: 1.5;
+  color: rgba(251, 244, 249, 1);
+  position: relative;
+}
+.svg__wVvcF {
+  object-fit: cover;
+  max-width: 100%;
+  color: #f3d6e9;
+  width: 2px;
+  height: 35px;
+  display: block;
+  position: relative;
+  flex-shrink: 0;
+}
+.button61 {
+  width: auto;
+  height: auto;
+  display: flex;
+  position: relative;
+  flex-direction: row;
+  column-gap: 8px;
+  align-items: center;
+  justify-content: center;
+}
+.button62 {
+  display: block;
+  font-size: 14px;
+  font-family: "ITC Avant Garde Gothic Pro";
+  letter-spacing: 0em;
+  line-height: 1.5;
+  color: rgba(251, 244, 249, 1);
+  position: relative;
+}
+.svg__y3LR6 {
+  object-fit: cover;
+  max-width: 100%;
+  color: #f3d6e9;
+  width: 2px;
+  height: 35px;
+  display: block;
+  position: relative;
+  flex-shrink: 0;
+}
+.button63 {
+  width: auto;
+  height: auto;
+  display: flex;
+  position: relative;
+  flex-direction: row;
+  column-gap: 8px;
+  align-items: center;
+  justify-content: center;
+}
+.button64 {
+  display: block;
+  font-size: 14px;
+  font-family: "ITC Avant Garde Gothic Pro";
+  letter-spacing: 0em;
+  line-height: 1.5;
+  color: rgba(191, 78, 121, 1);
+  position: relative;
+}
+.row2 {
+  width: auto;
+  height: auto;
+  display: flex;
+  position: relative;
+  flex-direction: row;
+  column-gap: 64px;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+.credits2 {
+  width: auto;
+  height: auto;
+  display: flex;
+  position: relative;
+  flex-direction: row;
+  column-gap: 24px;
+  align-items: center;
+  justify-content: flex-start;
+}
+.text__mqsQb {
+  display: block;
+  font-size: 14px;
+  font-family: "ITC Avant Garde Gothic Pro";
+  letter-spacing: 0em;
+  line-height: 1.5;
+  color: rgba(243, 214, 233, 1);
+  position: relative;
+}
